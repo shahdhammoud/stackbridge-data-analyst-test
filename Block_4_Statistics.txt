@@ -1,0 +1,13 @@
+Task 1: Enthusiastic Management
+Correct answers: Options 3 and 4.
+The test is representative only for similar small towns, not nationwide.
+The effect confirms potential, so further experiments in other towns are warranted before full rollout.
+
+Task 2: p-value
+Correct answer: Option 2.
+p-value is the probability of observing this or a more extreme result given that the null hypothesis is true.
+
+Task 3: Parametric Test
+Yes, we can use Student's t-test.
+Although the distribution is log-normal, the sample size exceeds 5 million observations.
+By the Central Limit Theorem, the distribution of the sample mean is approximately normal at this scale, making the t-test valid.

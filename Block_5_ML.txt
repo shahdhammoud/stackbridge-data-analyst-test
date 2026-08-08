@@ -1,0 +1,26 @@
+Task 1: Ponies Are Also Horses
+I will take the model with ROC-AUC = 0.1.
+Although it performs worse than random guessing, inverting all its predictions gives an effective ROC-AUC of 0.9 (1 - 0.1), which is significantly better than the 0.7 model.
+
+Task 2: Manual ROC-AUC Calculation
+Steps:
+1. Total positives = 7, total negatives = 8
+2. Using threshold 0.6: TP=6, FP=2, TN=6, FN=1
+3. Moved threshold from 1.0 to 0.25, calculating TPR and FPR at each step
+4. Calculated area under the ROC curve using the trapezoidal rule
+
+Answer: 0.75
+
+Task 3: Manual Pearson Correlation
+Steps:
+1. Mean coffee = 2.3, mean score = 73.2
+2. Sum of (x-mean_x)(y-mean_y) = -93.60
+3. Sum of (x-mean_x)^2 = 8.10
+4. Sum of (y-mean_y)^2 = 1499.60
+5. r = -93.60 / sqrt(8.10 * 1499.60) = -93.60 / 110.21
+
+Answer: r = -0.85
+
+Conclusion: There is a strong negative correlation between coffee consumption and exam scores.
+However, correlation does not imply causation. A confounding variable such as stress
+may cause both increased coffee consumption and lower exam scores simultaneously.
